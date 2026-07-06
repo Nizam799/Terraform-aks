@@ -19,4 +19,4 @@ jobs:
    secrets: inherit
    with:
     subscriptionId: ${{vars.SUBSCRIPTION_ID}}
-    workingDirectory: ./aks-eployment
+    workingDirectory: ./aks-deployment
