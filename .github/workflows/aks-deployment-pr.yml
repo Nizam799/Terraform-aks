@@ -1,0 +1,21 @@
+name: AKS Deployment PR
+
+on: 
+ pull_request:
+   types: [opened, synchronize, reopened, edited]
+   paths:
+    - ".github/workflows/aks-deployment-pr.yml"
+    - "aks-deployment/**"
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+ Deployment:
+  name: Terraform Plan PR
+  uses: NizamORG/Terraform-reusable/.github/workflows/terraform-pr.yml@v1
+  secrets: inherit
+  with:
+   subscriptionId: ${{vars.SUBSCRIPTION_ID}}
+   workingDirectory: ./aks-deployment
