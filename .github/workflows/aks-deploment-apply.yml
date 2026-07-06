@@ -1,4 +1,4 @@
-name: Resource Deployment Apply
+name: AKS Deployment Apply
 
 on: 
  push:

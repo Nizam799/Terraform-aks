@@ -1,4 +1,4 @@
-name: Resource Deployment PR
+name: AKS Deployment PR
 
 on: 
  pull_request:
