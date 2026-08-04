@@ -48,6 +48,9 @@ variable "newpool1" {
 variable "nodecount" {
   type = number
 }
+variable "nodecount" {
+  type = number
+}
 
 variable "subscription" {
   type        = string
